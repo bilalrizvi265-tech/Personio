@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syed Bilal Abbas · Portfolio</title>
+<meta name="description" content="Portfolio of Syed Bilal Abbas: partnerships, partner enablement, dashboards and process design.">
+<style>
+:root{--ink:#0B0B0B;--soft:#525252;--line:#E6E6E6;--bg:#FFFFFF;--tint:#F8EFFB;--tint2:#EDD6F5;--purple:#8821AB;--deep:#6A2183;--lilac:#8662E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Helvetica Neue",Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-size:15px;letter-spacing:-.2px}
+nav .links a{margin-left:20px;font-size:14px;text-decoration:none;color:var(--soft)}
+nav .links a:hover{color:var(--purple)}
+.hero{padding:88px 0 64px;background:linear-gradient(180deg,var(--tint) 0%,#fff 100%)}
+.kicker{display:inline-block;font-size:13px;font-weight:600;color:var(--purple);background:#fff;border:1px solid var(--tint2);padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-1.8px;margin:20px 0 18px;max-width:860px}
+h1 span{color:var(--purple)}
+.lead{font-size:19px;color:var(--soft);max-width:680px;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--purple);border-color:var(--purple)}
+.btn:hover{border-color:var(--purple);color:var(--purple)}
+.btn.primary:hover{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{display:block;font-size:30px;letter-spacing:-1px}
+.stat span{font-size:14px;color:var(--soft)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;line-height:1.1;margin:0 0 10px}
+h2 span{color:var(--purple)}
+.sub{color:var(--soft);font-size:17px;margin:0 0 36px;max-width:700px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--purple)}
+.card h3{font-size:19px;margin:8px 0 8px;letter-spacing:-.3px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.card .proof{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink)}
+.case{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center;margin-bottom:28px;border:1px solid var(--line);border-radius:24px;padding:28px}
+.case:nth-child(even){background:var(--tint)}
+.case .n{font-size:13px;font-weight:700;color:var(--purple);letter-spacing:.6px}
+.case h3{font-size:26px;letter-spacing:-.6px;margin:6px 0 12px;line-height:1.15}
+.case dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:8px 14px;font-size:15px}
+.case dt{font-weight:700}
+.case dd{margin:0;color:var(--soft)}
+.big{font-size:56px;font-weight:800;letter-spacing:-2px;line-height:1;color:var(--purple)}
+.big small{display:block;font-size:15px;font-weight:500;letter-spacing:0;color:var(--soft);margin-top:8px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.flow div{background:#fff;border:1.5px solid var(--ink);border-radius:12px;padding:10px 14px;font-weight:600;font-size:14px}
+.flow i{color:var(--purple);font-style:normal;font-weight:800}
+.bars{display:grid;gap:10px;font-size:14px}
+.bar{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:10px}
+.bar div{height:26px;border-radius:8px;background:var(--ink);color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;padding-left:10px}
+.bar div.after{background:var(--purple)}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.phase{border-radius:20px;padding:24px;background:var(--ink);color:#fff}
+.phase:nth-child(2){background:var(--deep)}
+.phase:nth-child(3){background:var(--purple)}
+.phase b{font-size:13px;letter-spacing:.8px;opacity:.8}
+.phase h3{font-size:21px;margin:6px 0 12px}
+.phase ul{margin:0;padding-left:18px;font-size:15px;opacity:.92}
+.phase li{margin-bottom:6px}
+.dash{overflow:hidden;border:1px solid var(--line);border-radius:24px;padding:24px;background:#fff}
+.dash .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.dash .top b{font-size:18px}
+.dash .top span{font-size:13px;color:var(--soft)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:var(--tint);border-radius:14px;padding:14px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.5px}
+.kpi span{font-size:13px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--soft);border-bottom:1.5px solid var(--ink);padding:8px 6px}
+td{padding:11px 6px;border-bottom:1px solid var(--line)}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.g{background:#E6F7EC;color:#137A3A}.a{background:#FFF3D6;color:#8A5A00}.r{background:#FDE3E3;color:#A11B1B}
+.meter{height:8px;border-radius:99px;background:var(--line);overflow:hidden;width:120px}
+.meter i{display:block;height:100%;background:var(--purple)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.work a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:18px;padding:20px;transition:.15s}
+.work a:hover{border-color:var(--purple);transform:translateY(-2px)}
+.work b{display:block;font-size:16px;margin-bottom:4px}
+.work span{font-size:14px;color:var(--soft)}
+footer{background:var(--ink);color:#fff;padding:64px 0}
+footer h2{color:#fff}
+footer p{color:#CFCFCF;max-width:620px}
+footer .btn{border-color:#fff;color:#fff}
+footer .btn.primary{background:#fff;color:var(--ink)}
+footer .btn:hover{border-color:var(--tint2);color:var(--tint2)}
+footer .btn.primary:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
+.small{font-size:13px;color:#9A9A9A;margin-top:28px}
+@media (max-width:860px){
+ .stats,.kpis{grid-template-columns:repeat(2,1fr)}
+ .grid3,.plan,.work{grid-template-columns:1fr}
+ .case{grid-template-columns:1fr;padding:22px}
+ .case dl{grid-template-columns:1fr}
+ .flow div{font-size:13px;padding:8px 10px}
+ .big{font-size:44px}
+ nav .links{display:none}
+ table{font-size:13px}
+ .meter{width:70px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Syed Bilal Abbas</b><div class="links"><a href="#fit">Fit</a><a href="#cases">Case studies</a><a href="#plan">First 90 days</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+ <span class="kicker">Portfolio for Personio · Working Student Partnerships</span>
+ <h1>Partners grow Personio.<br><span>I would help them grow faster.</span></h1>
+ <p class="lead">I build partner channels, enable the people in them and keep the operational engine clean: dashboards for leadership, tidy CRM data and workflows that scale. Here is the proof, and how I would start.</p>
+ <div class="btns">
+  <a class="btn primary" href="Bilal-Abbas-CV-Personio.pdf">Download my CV</a>
+  <a class="btn" href="https://www.linkedin.com/in/bilal-abbas-970184220">LinkedIn</a>
+  <a class="btn" href="#contact">Get in touch</a>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>40k to 45k</b><span>opt ins from a marketplace partnership I built</span></div>
+  <div class="stat"><b>4 to 6</b><span>partner teams I enabled with workshops and guides</span></div>
+  <div class="stat"><b>~30%</b><span>fewer CRM errors after cleaning 100+ HubSpot records</span></div>
+  <div class="stat"><b>2 to 4 h</b><span>saved per cycle with an automated Power BI dashboard</span></div>
+ </div>
+</div></header>
+
+<section id="fit"><div class="wrap">
+ <h2>Your role, <span>my track record.</span></h2>
+ <p class="sub">Every responsibility in the job description, matched with something I have already done.</p>
+ <div class="grid3">
+  <div class="card"><div class="tag">Strategic projects</div><h3>From idea to live partnership</h3><p>Pitched, aligned and launched a checkout partnership with Daraz, Pakistan's largest online marketplace.</p><div class="proof">40,000 to 45,000 opt ins</div></div>
+  <div class="card"><div class="tag">Enablement</div><h3>Partners who feel confident</h3><p>Ran train the trainer workshops with guides and checklists, then collected feedback after every cycle.</p><div class="proof">4 to 6 partner teams</div></div>
+  <div class="card"><div class="tag">Reporting and insights</div><h3>Dashboards leadership reads</h3><p>Built a Power BI dashboard fed by Power Automate and presented monthly insights to the CMO and CEO.</p><div class="proof">2 to 4 hours saved per cycle</div></div>
+  <div class="card"><div class="tag">Process design</div><h3>Workflows that scale</h3><p>Set up a SharePoint knowledge base with templates and version rules, and automations in n8n and Make.com.</p><div class="proof">16+ programmes, ~20% to 25% fewer duplicates</div></div>
+  <div class="card"><div class="tag">Operational execution</div><h3>Clean CRM, clean invoices</h3><p>Validated HubSpot records and reconciled agency invoices with finance against budget.</p><div class="proof">~30% fewer CRM errors</div></div>
+  <div class="card"><div class="tag">Communication</div><h3>Slides for real decisions</h3><p>Turned input from 10+ stakeholders into short leadership updates with three findings and a next step.</p><div class="proof">Monthly CMO and CEO reviews</div></div>
+ </div>
+</div></section>
+
+<section id="cases"><div class="wrap">
+ <h2>Three case studies.</h2>
+ <p class="sub">What the problem was, what I did, and what happened.</p>
+
+ <div class="case">
+  <div><div class="n">CASE 01 · PARTNERSHIPS</div><h3>Building a new channel with Pakistan's largest marketplace</h3>
+   <dl><dt>Challenge</dt><dd>Reach new customers where they already shop, without a big sales team.</dd>
+   <dt>What I did</dt><dd>Brought the idea of insurance at checkout to Daraz and aligned our product, IT and partner teams around one shared plan.</dd>
+   <dt>Result</dt><dd>The first gadget insurance add on at checkout on Daraz.</dd></dl></div>
+  <div class="big">40k to 45k<small>customers opted in through the partner channel</small></div>
+ </div>
+
+ <div class="case">
+  <div><div class="n">CASE 02 · REPORTING</div><h3>A leadership dashboard that builds itself</h3>
+   <dl><dt>Challenge</dt><dd>A manual monthly report took 6 to 8 hours and came from many files.</dd>
+   <dt>What I did</dt><dd>Mapped the process, connected the sources with Power Automate and built one Power BI view for the CMO and CEO.</dd>
+   <dt>Result</dt><dd>2 to 4 hours saved every cycle and one version of the truth.</dd></dl></div>
+  <div>
+   <div class="flow"><div>SharePoint</div><i>→</i><div>Excel and Power Query</div><i>→</i><div>Power BI</div></div>
+   <div class="bars" style="margin-top:22px">
+    <div class="bar"><span>Before</span><div style="width:100%">6 to 8 hours per cycle</div></div>
+    <div class="bar"><span>After</span><div class="after" style="width:57%">2 to 4 hours less</div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="case">
+  <div><div class="n">CASE 03 · ENABLEMENT</div><h3>One place for every partner to find answers</h3>
+   <dl><dt>Challenge</dt><dd>Partner teams worked from scattered, outdated files.</dd>
+   <dt>What I did</dt><dd>Built a SharePoint knowledge base with templates and version rules, and ran train the trainer sessions on it.</dd>
+   <dt>Result</dt><dd>Duplicate versions fell by about 20% to 25%, and handover gaps shrank.</dd></dl></div>
+  <div class="big">16+<small>programmes organised in one enablement hub for 4 to 6 partner teams</small></div>
+ </div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+ <h2>My first 90 days <span>in Partner Ops.</span></h2>
+ <p class="sub">A starting idea, to be shaped with the Head of Partnerships.</p>
+ <div class="plan">
+  <div class="phase"><b>DAYS 1 TO 30</b><h3>Learn and clean</h3><ul><li>Map every partner process end to end</li><li>Audit CRM data for partners and leads</li><li>Fix the quick wins in invoice coordination</li></ul></div>
+  <div class="phase"><b>DAYS 31 TO 60</b><h3>See and share</h3><ul><li>Build a partner portfolio dashboard</li><li>Create a partner onboarding kit</li><li>Set a monthly partner review rhythm</li></ul></div>
+  <div class="phase"><b>DAYS 61 TO 90</b><h3>Scale</h3><ul><li>Automate lead creation and reminders</li><li>Standardise templates across partners</li><li>Feed insights into leadership updates</li></ul></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>A partner dashboard, <span>sketched.</span></h2>
+ <p class="sub">The kind of view I would build so leadership sees partner health at a glance.</p>
+ <div class="dash">
+  <div class="top"><b>Partner portfolio · Q1 view</b><span>Illustrative data, not Personio figures</span></div>
+  <div class="kpis">
+   <div class="kpi"><b>48</b><span>active partners</span></div>
+   <div class="kpi"><b>312</b><span>partner sourced leads</span></div>
+   <div class="kpi"><b>27%</b><span>lead to deal rate</span></div>
+   <div class="kpi"><b>9 days</b><span>average invoice cycle</span></div>
+  </div>
+  <div style="overflow-x:auto">
+  <table>
+   <tr><th>Partner</th><th>Type</th><th>Leads</th><th>Enablement</th><th>Health</th></tr>
+   <tr><td>Partner A</td><td>Tax advisor</td><td>64</td><td><div class="meter"><i style="width:90%"></i></div></td><td><span class="pill g">Strong</span></td></tr>
+   <tr><td>Partner B</td><td>Payroll provider</td><td>41</td><td><div class="meter"><i style="width:70%"></i></div></td><td><span class="pill g">Strong</span></td></tr>
+   <tr><td>Partner C</td><td>HR consultancy</td><td>18</td><td><div class="meter"><i style="width:45%"></i></div></td><td><span class="pill a">Needs training</span></td></tr>
+   <tr><td>Partner D</td><td>Software reseller</td><td>5</td><td><div class="meter"><i style="width:20%"></i></div></td><td><span class="pill r">At risk</span></td></tr>
+  </table>
+  </div>
+  <p class="note">Partners A to D and every number here are made up to show the format.</p>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2>More of my work.</h2>
+ <p class="sub">Presentations, design and video from my time as Marketing Manager.</p>
+ <div class="work">
+  <a href="https://1drv.ms/p/c/cd1e6232f22dff22/IQC5E-9QL-4rQYqftOL6bwVTAdgQtfTayZIq_-6dbko6KuM?e=9DBANb"><b>Management presentation</b><span>OneDrive</span></a>
+  <a href="https://www.behance.net/gallery/249030879/website"><b>Website project</b><span>Behance</span></a>
+  <a href="https://www.behance.net/gallery/249031131/JGI-Statics"><b>Campaign visuals</b><span>Behance</span></a>
+  <a href="https://vimeo.com/showcase/12375120"><b>Video samples</b><span>Vimeo</span></a>
+ </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+ <h2>Let's talk partners.</h2>
+ <p>M.A. student in International Management and Information Systems at FH Südwestfalen, available 20 hours per week in Munich for at least one year.</p>
+ <div class="btns" style="margin-top:22px">
+  <a class="btn primary" href="mailto:bilalrizvi265@gmail.com">bilalrizvi265@gmail.com</a>
+  <a class="btn" href="tel:+491783488577">+49 178 3488577</a>
+  <a class="btn" href="https://www.linkedin.com/in/bilal-abbas-970184220">LinkedIn</a>
+ </div>
+ <p class="small">Made by Syed Bilal Abbas for Personio, November 2026.</p>
+</div></footer>
+</body>
+</html>
